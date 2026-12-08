@@ -13,7 +13,6 @@ Flights, hotels and a day-by-day itinerary, crafted by a team of AI agents worki
 ![LangGraph](https://img.shields.io/badge/LangGraph-Multi--Agent-1C3C3C)
 ![Groq](https://img.shields.io/badge/LLM-Groq-F55036)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Neon-4169E1?logo=postgresql&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
 </div>
 
