@@ -182,16 +182,6 @@ TripPlanner_PoweredbyAI/
 
 ---
 
-## 🙏 Acknowledgments
-
-Trip Planner is based on the open-source project [TripMate AI](https://github.com/entbappy/TripMate-AI-A-Multi-Agent-Travel-Planner-with-LangGraph) by Bappy Ahmed. It has been redesigned and extended under the sponsorship of Luis Alfredo Illescas Sanchez.
-
-## 📄 License
-
-Released under the [MIT License](LICENSE).
-
----
-
 <div align="center">
 
 **✦ Powered by AI**
